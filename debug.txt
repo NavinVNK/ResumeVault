@@ -1,0 +1,10 @@
+$blTxtFile  = __DIR__ . '/rehirelist.txt';
+    $defaultBlacklist = [];
+
+    if (empty($defaultBlacklist) && is_readable($blTxtFile)) {
+        foreach (file($blTxtFile, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+            $line = trim($line);
+            if ($line === '' || $line[0] === '#') continue;
+            $defaultBlacklist[] = $line;
+        }
+    }

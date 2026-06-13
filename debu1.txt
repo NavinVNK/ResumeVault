@@ -1,0 +1,1 @@
+in rehirelist_ajax.php add logic in action 'delete' and 'edit' to remove the blList item if avai;able in sessionStorage if edited or deleted from rehirefulllist in user table.is it required to remove them in rehirelist which updates on session log out.Provide efficient logic

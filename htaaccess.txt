@@ -1,0 +1,17 @@
+https://7hills-manpower.com/login.php   
+This file take to login page they are three types of uses are there user, admin ,super admin privilaes
+
+
+https://7hills-manpower.com/fetch_files.php  This is a resume scanner tool page for admin and super admin users 
+
+https://7hills-manpower.com/fetch_files1.php This is a resume scanner tool page for user 
+This is a resume valt scanner page for users 
+
+https://7hills-manpower.com/blacklist_manager.php This page is to show list of backlist companies
+
+https://7hills-manpower.com/fetch_files4.php This page is access for rehire resumr scanner tool
+https://7hills-manpower.com/users.php This page is access for super admin only 
+
+
+
+

@@ -1,0 +1,19 @@
+RewriteEngine On
+RewriteBase /
+
+# Hide .php extension
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^/]+)$ $1.php [L]
+
+# Clean Routes
+RewriteRule ^login/?$ login.php [L]
+RewriteRule ^admin-scanner/?$ fetch_files.php [L]
+RewriteRule ^scanner/?$ fetch_files1.php [L]
+RewriteRule ^blacklist/?$ blacklist_manager.php [L]
+RewriteRule ^rehire-scanner/?$ fetch_files4.php [L]
+RewriteRule ^manage-users/?$ users.php [L]
+
+
+

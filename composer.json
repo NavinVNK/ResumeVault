@@ -1,0 +1,17 @@
+{
+  "name": "resumevault/screener",
+  "description": "Resume blacklist screener with PDF/DOCX extraction and email password reset",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "smalot/pdfparser": "^2.0",
+    "phpoffice/phpword": "^1.0",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": {}
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}
